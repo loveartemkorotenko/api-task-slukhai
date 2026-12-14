@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="login-form" hidden>
+    <h1>Log in</h1>
+    <input id="login" placeholder="Login" autocomplete="username" required>
+    <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+    <button>Log in</button>
+    <p id="login-error" class="error"></p>
+</form>
+
+<main id="main" hidden>
+    <header>
+        <h1>Products</h1>
+        <p>Hello, <b id="user-name"></b></p>
+        <button id="logout">Log out</button>
+    </header>
+
+    <p id="products-error" class="error"></p>
+    <section id="product-list"></section>
+
+    <nav>
+        <button id="prev">Previous</button>
+        <span id="page-indicator"></span>
+        <button id="next">Next</button>
+    </nav>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
